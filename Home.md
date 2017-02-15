@@ -7,6 +7,8 @@
 * [orboan/dcsss-httpd-wpdev](https://github.com/orboan/dcsss-httpd-wpdev)
 * [kdelfour/cloud9-docker](https://github.com/kdelfour/cloud9-docker)
 
+### Author: Oriol Boix Anfosso \<dev@orboan.com\>
+
 ## Usage:
 
 wpdev [options] \<action\> [options]
