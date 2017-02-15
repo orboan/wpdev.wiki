@@ -82,3 +82,5 @@ Stops the three containers
 
 Destroys the three containers and recreates them updating the wordpress core files and cleaning the database. All plugin and theme files developed are preserved
 
+## License
+This script is licensed under the GPLv3
