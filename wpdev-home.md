@@ -60,8 +60,10 @@ Before you begin make sure you have:
 * Next, execute: $> wpdev run -d mydomain.com
 * A bunch of directories and files are created under your /home/myuser/wp directory
 * Now you can access your wordpress development environment wit your Internet browser using:
-** mydomain.com&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;to access wordpress (add /wp-admin for the backend)
-** mydomain.com:81&nbsp;&nbsp;&nbsp;&nbsp;to access the Cloud9 IDE to start developing
+
+- mydomain.com&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;to access wordpress (add /wp-admin for the backend)
+
+- mydomain.com:81&nbsp;&nbsp;&nbsp;&nbsp;to access the Cloud9 IDE to start developing
 
 ### Important: all changes (wordpress files and database files) are persisted in the host os. You are safe to remove the containers, the data won't be lost by this action (wpdev rm). You are adviced to provide your own means for backing up the data stored in your server.
 
