@@ -76,7 +76,7 @@ Before you begin make sure you have:
 Creates and starts the three containers. Access to wordpress development environment through Internet browser at URL orboan.com
 
 
-`wpdev stops`
+`wpdev stop`
 
 Stops the three containers
 
